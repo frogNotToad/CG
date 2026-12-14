@@ -1,0 +1,10 @@
+.idea/
+
+build/
+build-*/
+cmake-build-*/
+
+*.spv
+imgui.ini
+/lab[1-4]/out.txt
+/lab[1-4]/err.txt
