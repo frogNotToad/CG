@@ -1,0 +1,38 @@
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\CMAKEFILES\579F3D6EEB363A2FDE7A8193532840C9\SPHERE.FRAG.SPV.RULE
+setlocal
+glslc C:/Users/Administrator/Desktop/MAI/CG/test/shaders/sphere.frag -o C:/Users/Administrator/Desktop/MAI/CG/test/shaders/sphere.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\CMAKEFILES\579F3D6EEB363A2FDE7A8193532840C9\SPHERE.VERT.SPV.RULE
+setlocal
+glslc C:/Users/Administrator/Desktop/MAI/CG/test/shaders/sphere.vert -o C:/Users/Administrator/Desktop/MAI/CG/test/shaders/sphere.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\CMAKEFILES\454553CA6251C1E82093F27C4B299836\SHADERS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Administrator/Desktop/MAI/CG/test -BC:/Users/Administrator/Desktop/MAI/CG/test/build-debug --check-stamp-file C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

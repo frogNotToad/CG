@@ -1,0 +1,150 @@
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\VK-BOOTSTRAP-SUBBUILD\CMAKEFILES\390829E812DE642C33DFE49162FD505A\VK-BOOTSTRAP-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/tmp/vk-bootstrap-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/Debug/vk-bootstrap-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\VK-BOOTSTRAP-SUBBUILD\CMAKEFILES\390829E812DE642C33DFE49162FD505A\VK-BOOTSTRAP-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/tmp/vk-bootstrap-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/Debug/vk-bootstrap-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\VK-BOOTSTRAP-SUBBUILD\CMAKEFILES\390829E812DE642C33DFE49162FD505A\VK-BOOTSTRAP-POPULATE-UPDATE.RULE
+setlocal
+cd C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/tmp/vk-bootstrap-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\VK-BOOTSTRAP-SUBBUILD\CMAKEFILES\390829E812DE642C33DFE49162FD505A\VK-BOOTSTRAP-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/Debug/vk-bootstrap-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\VK-BOOTSTRAP-SUBBUILD\CMAKEFILES\390829E812DE642C33DFE49162FD505A\VK-BOOTSTRAP-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/Debug/vk-bootstrap-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\VK-BOOTSTRAP-SUBBUILD\CMAKEFILES\390829E812DE642C33DFE49162FD505A\VK-BOOTSTRAP-POPULATE-BUILD.RULE
+setlocal
+cd C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/Debug/vk-bootstrap-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\VK-BOOTSTRAP-SUBBUILD\CMAKEFILES\390829E812DE642C33DFE49162FD505A\VK-BOOTSTRAP-POPULATE-INSTALL.RULE
+setlocal
+cd C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/Debug/vk-bootstrap-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\VK-BOOTSTRAP-SUBBUILD\CMAKEFILES\390829E812DE642C33DFE49162FD505A\VK-BOOTSTRAP-POPULATE-TEST.RULE
+setlocal
+cd C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/Debug/vk-bootstrap-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\VK-BOOTSTRAP-SUBBUILD\CMAKEFILES\738E6240FD7761E71D60FE79D9847374\VK-BOOTSTRAP-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E make_directory C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/Debug/vk-bootstrap-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -E touch C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/vk-bootstrap-populate-prefix/src/vk-bootstrap-populate-stamp/Debug/vk-bootstrap-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\VK-BOOTSTRAP-SUBBUILD\CMAKEFILES\7FBC14D3EEEF6DF9ABA8B0C9BDEE9EC3\VK-BOOTSTRAP-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\VK-BOOTSTRAP-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild -BC:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild --check-stamp-file C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

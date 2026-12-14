@@ -1,0 +1,14 @@
+# Target labels
+ vk-bootstrap-populate
+# Source files and their labels
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/7fbc14d3eeef6df9aba8b0c9bdee9ec3/vk-bootstrap-populate.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/738e6240fd7761e71d60fe79d9847374/vk-bootstrap-populate-complete.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-build.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-configure.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-download.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-install.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-mkdir.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-patch.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-test.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-update.rule

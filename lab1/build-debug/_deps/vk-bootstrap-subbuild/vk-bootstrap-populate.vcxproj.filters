@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\390829e812de642c33dfe49162fd505a\vk-bootstrap-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\390829e812de642c33dfe49162fd505a\vk-bootstrap-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\390829e812de642c33dfe49162fd505a\vk-bootstrap-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\390829e812de642c33dfe49162fd505a\vk-bootstrap-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\390829e812de642c33dfe49162fd505a\vk-bootstrap-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\390829e812de642c33dfe49162fd505a\vk-bootstrap-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\390829e812de642c33dfe49162fd505a\vk-bootstrap-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\390829e812de642c33dfe49162fd505a\vk-bootstrap-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\738e6240fd7761e71d60fe79d9847374\vk-bootstrap-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\7fbc14d3eeef6df9aba8b0c9bdee9ec3\vk-bootstrap-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\_deps\vk-bootstrap-subbuild\CMakeFiles\vk-bootstrap-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1FFCDFEE-6C7F-35B7-955A-6A3FAEF201F3}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,58 @@
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB3\BUILD-DEBUG\CMAKEFILES\F99C91272732910790D4CA6F7C91C1ED\MARKER.FRAG.SPV.RULE
+setlocal
+glslc C:/Users/Administrator/Desktop/MAI/CG/lab3/shaders/marker.frag -o C:/Users/Administrator/Desktop/MAI/CG/lab3/shaders/marker.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB3\BUILD-DEBUG\CMAKEFILES\F99C91272732910790D4CA6F7C91C1ED\MARKER.VERT.SPV.RULE
+setlocal
+glslc C:/Users/Administrator/Desktop/MAI/CG/lab3/shaders/marker.vert -o C:/Users/Administrator/Desktop/MAI/CG/lab3/shaders/marker.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB3\BUILD-DEBUG\CMAKEFILES\F99C91272732910790D4CA6F7C91C1ED\SPHERE.FRAG.SPV.RULE
+setlocal
+glslc C:/Users/Administrator/Desktop/MAI/CG/lab3/shaders/sphere.frag -o C:/Users/Administrator/Desktop/MAI/CG/lab3/shaders/sphere.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB3\BUILD-DEBUG\CMAKEFILES\F99C91272732910790D4CA6F7C91C1ED\SPHERE.VERT.SPV.RULE
+setlocal
+glslc C:/Users/Administrator/Desktop/MAI/CG/lab3/shaders/sphere.vert -o C:/Users/Administrator/Desktop/MAI/CG/lab3/shaders/sphere.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB3\BUILD-DEBUG\CMAKEFILES\EBA7FAC89F39F255C40AC21DAA742A34\SHADERS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB3\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Administrator/Desktop/MAI/CG/lab3 -BC:/Users/Administrator/Desktop/MAI/CG/lab3/build-debug --check-stamp-file C:/Users/Administrator/Desktop/MAI/CG/lab3/build-debug/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

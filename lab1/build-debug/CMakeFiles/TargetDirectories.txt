@@ -1,0 +1,16 @@
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/CMakeFiles/vulkan-starter-app.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/CMakeFiles/shaders.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/CMakeFiles/INSTALL.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/CMakeFiles/ALL_BUILD.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/CMakeFiles/ZERO_CHECK.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-build/CMakeFiles/uninstall.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-build/CMakeFiles/INSTALL.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-build/src/CMakeFiles/glfw.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-build/src/CMakeFiles/update_mappings.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-build/src/CMakeFiles/INSTALL.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-build/CMakeFiles/vk-bootstrap.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-build/CMakeFiles/INSTALL.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-build/CMakeFiles/ALL_BUILD.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-build/CMakeFiles/INSTALL.dir
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-build/CMakeFiles/ALL_BUILD.dir

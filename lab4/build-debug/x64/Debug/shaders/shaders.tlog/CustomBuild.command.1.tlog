@@ -1,0 +1,68 @@
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB4\BUILD-DEBUG\CMAKEFILES\BC400EB76F93F38A827C39B41F955564\MARKER.FRAG.SPV.RULE
+setlocal
+glslc C:/Users/Administrator/Desktop/MAI/CG/lab4/shaders/marker.frag -o C:/Users/Administrator/Desktop/MAI/CG/lab4/shaders/marker.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB4\BUILD-DEBUG\CMAKEFILES\BC400EB76F93F38A827C39B41F955564\MARKER.VERT.SPV.RULE
+setlocal
+glslc C:/Users/Administrator/Desktop/MAI/CG/lab4/shaders/marker.vert -o C:/Users/Administrator/Desktop/MAI/CG/lab4/shaders/marker.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB4\BUILD-DEBUG\CMAKEFILES\BC400EB76F93F38A827C39B41F955564\SHADOW.VERT.SPV.RULE
+setlocal
+glslc C:/Users/Administrator/Desktop/MAI/CG/lab4/shaders/shadow.vert -o C:/Users/Administrator/Desktop/MAI/CG/lab4/shaders/shadow.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB4\BUILD-DEBUG\CMAKEFILES\BC400EB76F93F38A827C39B41F955564\SPHERE.FRAG.SPV.RULE
+setlocal
+glslc C:/Users/Administrator/Desktop/MAI/CG/lab4/shaders/sphere.frag -o C:/Users/Administrator/Desktop/MAI/CG/lab4/shaders/sphere.frag.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB4\BUILD-DEBUG\CMAKEFILES\BC400EB76F93F38A827C39B41F955564\SPHERE.VERT.SPV.RULE
+setlocal
+glslc C:/Users/Administrator/Desktop/MAI/CG/lab4/shaders/sphere.vert -o C:/Users/Administrator/Desktop/MAI/CG/lab4/shaders/sphere.vert.spv
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB4\BUILD-DEBUG\CMAKEFILES\B4200A476521DFEB79E860756DC31D9B\SHADERS.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\LAB4\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Administrator/Desktop/MAI/CG/lab4 -BC:/Users/Administrator/Desktop/MAI/CG/lab4/build-debug --check-stamp-file C:/Users/Administrator/Desktop/MAI/CG/lab4/build-debug/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

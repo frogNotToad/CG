@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/vk-bootstrap-populate"
+		},
+		{
+			"file" : "C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/7fbc14d3eeef6df9aba8b0c9bdee9ec3/vk-bootstrap-populate.rule"
+		},
+		{
+			"file" : "C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/738e6240fd7761e71d60fe79d9847374/vk-bootstrap-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vk-bootstrap-subbuild/CMakeFiles/390829e812de642c33dfe49162fd505a/vk-bootstrap-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"vk-bootstrap-populate"
+		],
+		"name" : "vk-bootstrap-populate"
+	}
+}

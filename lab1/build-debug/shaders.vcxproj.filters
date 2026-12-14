@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\CMakeFiles\579f3d6eeb363a2fde7a8193532840c9\sphere.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\CMakeFiles\579f3d6eeb363a2fde7a8193532840c9\sphere.vert.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\CMakeFiles\454553ca6251c1e82093f27c4b299836\shaders.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\test\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Administrator\Desktop\MAI\CG\test\build-debug\CMakeFiles\shaders" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7A98D44E-D129-3AFC-B0E8-959D22BF344E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

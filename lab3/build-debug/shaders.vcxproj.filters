@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\lab3\build-debug\CMakeFiles\f99c91272732910790d4ca6f7c91c1ed\marker.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\lab3\build-debug\CMakeFiles\f99c91272732910790d4ca6f7c91c1ed\marker.vert.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\lab3\build-debug\CMakeFiles\f99c91272732910790d4ca6f7c91c1ed\sphere.frag.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\lab3\build-debug\CMakeFiles\f99c91272732910790d4ca6f7c91c1ed\sphere.vert.spv.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\lab3\build-debug\CMakeFiles\eba7fac89f39f255c40ac21daa742a34\shaders.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\lab3\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Administrator\Desktop\MAI\CG\lab3\build-debug\CMakeFiles\shaders" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{25CF2887-27F4-38F3-8240-84DC2DE40A65}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,112 @@
+#version 450
+
+
+layout(location = 0) in vec3 in_position;
+layout(location = 1) in vec3 in_normal;
+
+layout(location = 0) out vec4 out_color;
+
+struct PointLight {
+	vec4 position_intensity;
+	vec4 color;
+};
+
+struct SpotLight {
+	PointLight light;
+	vec4 direction_cos_inner;
+	vec4 cos_outer_pad;
+};
+
+// Добавил буфферы
+layout(std140, set = 0, binding = 0) uniform SceneUniforms {
+	mat4 view_projection;
+	vec4 camera_position;
+	vec4 camera_forward_ortho;
+	vec4 directional_direction;
+	vec4 directional_color_intensity;
+	vec4 ambient;
+	uint point_count;
+	uint spot_count;
+} scene;
+
+// Точечные источники света
+layout(std430, set = 0, binding = 1) readonly buffer PointLights {
+	PointLight point_lights[];
+};
+
+// Прожекторы
+layout(std430, set = 0, binding = 2) readonly buffer SpotLights {
+	SpotLight spot_lights[];
+};
+
+layout(std140, set = 1, binding = 0) uniform ModelUniforms {
+	mat4 model;
+	vec4 albedo;
+	vec4 specular_shininess;
+} object;
+
+// Вычисляю блик по Блинн-Фонгу
+vec3 blinnPhong(vec3 n, vec3 l, vec3 v) {
+	float diffuse = max(dot(n, l), 0.0);
+	if (diffuse == 0.0) {
+		return vec3(0.0);
+	}
+
+	vec3 color = object.albedo.rgb * diffuse;
+	vec3 halfway = l + v;
+	if (dot(v, v) > 0.0 && length(halfway) > 0.001) {
+		vec3 h = normalize(halfway);
+		float specular = pow(max(dot(n, h), 0.0), object.specular_shininess.w);
+		color += object.specular_shininess.rgb * specular;
+	}
+	return color;
+}
+
+vec3 localContribution(PointLight light, vec3 n, vec3 v, vec4 direction_cos_inner, float cos_outer, bool is_spot) {
+	vec3 to_light = light.position_intensity.xyz - in_position;
+	float distance_squared = dot(to_light, to_light);
+	if (distance_squared < 0.000001) {
+		return vec3(0.0);
+	}
+
+	vec3 l = to_light / sqrt(distance_squared);
+	float cone = 1.0;
+	if (is_spot) {
+		float cosine = dot(direction_cos_inner.xyz, -l);
+		float cos_inner = direction_cos_inner.w;
+		if (cos_inner > cos_outer) {
+			cone = smoothstep(cos_outer, cos_inner, cosine);
+		} else {
+			cone = step(cos_outer, cosine);
+		}
+	}
+	float intensity = light.position_intensity.w * cone / distance_squared;
+	return blinnPhong(n, l, v) * light.color.rgb * intensity;
+}
+
+void main() {
+	vec3 normal = normalize(in_normal);
+	vec3 light_direction = -scene.directional_direction.xyz;
+	// Вычисляю направление к камере
+	vec3 to_eye = scene.camera_position.xyz - in_position;
+	if (scene.camera_forward_ortho.w > 0.0) {
+		to_eye = -scene.camera_forward_ortho.xyz;
+	}
+	float eye_distance = length(to_eye);
+	vec3 view_direction = vec3(0.0);
+	if (eye_distance > 0.0) {
+		view_direction = to_eye / eye_distance;
+	}
+
+	vec3 color = object.albedo.rgb * scene.ambient.rgb;
+	color += blinnPhong(normal, light_direction, view_direction)
+		* scene.directional_color_intensity.rgb * scene.directional_color_intensity.w;
+	for (uint i = 0; i < scene.point_count; ++i) {
+		color += localContribution(point_lights[i], normal, view_direction, vec4(0.0), 0.0, false);
+	}
+	for (uint i = 0; i < scene.spot_count; ++i) {
+		SpotLight spot = spot_lights[i];
+		color += localContribution(spot.light, normal, view_direction, spot.direction_cos_inner, spot.cos_outer_pad.x, true);
+	}
+	out_color = vec4(color, 1.0);
+}

@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\lab4\build-debug\CMakeFiles\ca205053f3875ca7ad708d1ec4898dcc\update_mappings.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\Administrator\Desktop\MAI\CG\lab3\build-debug\_deps\glfw-src\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\Administrator\Desktop\MAI\CG\lab3\build-debug\_deps\glfw-src\src\mappings.h.in">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="C:\Users\Administrator\Desktop\MAI\CG\lab3\build-debug\_deps\glfw-src\CMake\GenerateMappings.cmake" />
+    <None Include="C:\Users\Administrator\Desktop\MAI\CG\lab4\build-debug\_deps\glfw-build\src\CMakeFiles\update_mappings" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{78F2946C-BCC0-38D4-9BB8-A3800191957A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{899DD25C-EDA4-33B5-97DE-629E7D6C517F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

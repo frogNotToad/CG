@@ -1,0 +1,10 @@
+^C:\USERS\ADMINISTRATOR\DESKTOP\MAI\CG\TEST\BUILD-DEBUG\_DEPS\IMGUI-SUBBUILD\CMAKEFILES\A3C13D86B8C44F941906F34CD922B8BC\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\18\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SC:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild -BC:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/imgui-populate.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

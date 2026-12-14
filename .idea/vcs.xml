@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/lab1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/lab1/build-debug/_deps/glfw-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/lab1/build-debug/_deps/imgui-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/lab1/build-debug/_deps/vk-bootstrap-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/lab1/build-debug/_deps/vulkanmemoryallocator-src" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/vulkan-starter-app" vcs="Git" />
+  </component>
+</project>

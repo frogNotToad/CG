@@ -1,0 +1,14 @@
+# Target labels
+ glfw-populate
+# Source files and their labels
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-subbuild/CMakeFiles/3ac0efbdd935c959d3308e8bac8e9384/glfw-populate.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-subbuild/CMakeFiles/a0f7edf850964b42359743fa7e4489cb/glfw-populate-complete.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-subbuild/CMakeFiles/e9f96b4fccaaef62c3a8ef5a0a0875e9/glfw-populate-build.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-subbuild/CMakeFiles/e9f96b4fccaaef62c3a8ef5a0a0875e9/glfw-populate-configure.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-subbuild/CMakeFiles/e9f96b4fccaaef62c3a8ef5a0a0875e9/glfw-populate-download.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-subbuild/CMakeFiles/e9f96b4fccaaef62c3a8ef5a0a0875e9/glfw-populate-install.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-subbuild/CMakeFiles/e9f96b4fccaaef62c3a8ef5a0a0875e9/glfw-populate-mkdir.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-subbuild/CMakeFiles/e9f96b4fccaaef62c3a8ef5a0a0875e9/glfw-populate-patch.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-subbuild/CMakeFiles/e9f96b4fccaaef62c3a8ef5a0a0875e9/glfw-populate-test.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/glfw-subbuild/CMakeFiles/e9f96b4fccaaef62c3a8ef5a0a0875e9/glfw-populate-update.rule

@@ -1,0 +1,14 @@
+# Target labels
+ imgui-populate
+# Source files and their labels
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/CMakeFiles/imgui-populate
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/CMakeFiles/a3c13d86b8c44f941906f34cd922b8bc/imgui-populate.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/CMakeFiles/2dfccbfd115e0b6254c81540e094162f/imgui-populate-complete.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/CMakeFiles/f9e7ed58046f43888436a7b5b74fba0c/imgui-populate-build.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/CMakeFiles/f9e7ed58046f43888436a7b5b74fba0c/imgui-populate-configure.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/CMakeFiles/f9e7ed58046f43888436a7b5b74fba0c/imgui-populate-download.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/CMakeFiles/f9e7ed58046f43888436a7b5b74fba0c/imgui-populate-install.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/CMakeFiles/f9e7ed58046f43888436a7b5b74fba0c/imgui-populate-mkdir.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/CMakeFiles/f9e7ed58046f43888436a7b5b74fba0c/imgui-populate-patch.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/CMakeFiles/f9e7ed58046f43888436a7b5b74fba0c/imgui-populate-test.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/imgui-subbuild/CMakeFiles/f9e7ed58046f43888436a7b5b74fba0c/imgui-populate-update.rule

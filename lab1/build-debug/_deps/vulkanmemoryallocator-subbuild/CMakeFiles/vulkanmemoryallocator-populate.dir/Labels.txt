@@ -1,0 +1,14 @@
+# Target labels
+ vulkanmemoryallocator-populate
+# Source files and their labels
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/vulkanmemoryallocator-populate
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/c0cec7fb3e4f6f97e70e1cbd5652f60c/vulkanmemoryallocator-populate.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/bd2c7b8b951956303d787c375d673793/vulkanmemoryallocator-populate-complete.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/c0bbbb362bee518a94a7eadf90a0a094/vulkanmemoryallocator-populate-build.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/c0bbbb362bee518a94a7eadf90a0a094/vulkanmemoryallocator-populate-configure.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/c0bbbb362bee518a94a7eadf90a0a094/vulkanmemoryallocator-populate-download.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/c0bbbb362bee518a94a7eadf90a0a094/vulkanmemoryallocator-populate-install.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/c0bbbb362bee518a94a7eadf90a0a094/vulkanmemoryallocator-populate-mkdir.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/c0bbbb362bee518a94a7eadf90a0a094/vulkanmemoryallocator-populate-patch.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/c0bbbb362bee518a94a7eadf90a0a094/vulkanmemoryallocator-populate-test.rule
+C:/Users/Administrator/Desktop/MAI/CG/test/build-debug/_deps/vulkanmemoryallocator-subbuild/CMakeFiles/c0bbbb362bee518a94a7eadf90a0a094/vulkanmemoryallocator-populate-update.rule
